@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title desc">
+  <title id="title">Guitars on a warmly lit concert stage</title>
+  <desc id="desc">An original illustration of electric and acoustic guitars beside a microphone under golden stage lights.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#172b45"/><stop offset="1" stop-color="#090f19"/></linearGradient>
+    <linearGradient id="wood" x2="1" y2="1"><stop stop-color="#f1c27b"/><stop offset=".5" stop-color="#a85d32"/><stop offset="1" stop-color="#512c22"/></linearGradient>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe5a8" stop-opacity=".85"/><stop offset="1" stop-color="#d68a36" stop-opacity="0"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <circle cx="170" cy="60" r="65" fill="#f3bd66" opacity=".55" filter="url(#glow)"/>
+  <circle cx="625" cy="55" r="70" fill="#f3bd66" opacity=".5" filter="url(#glow)"/>
+  <path d="M170 45 L60 450 L310 450Z M625 40 L500 450 L760 450Z" fill="url(#gold)" opacity=".55"/>
+  <path d="M0 465 Q200 430 400 465 T800 455 V560 H0Z" fill="#080d14"/>
+  <!-- acoustic guitar -->
+  <g transform="translate(250 105) rotate(-12 100 220)">
+    <rect x="87" y="-10" width="27" height="245" rx="8" fill="#8c542e" stroke="#e5b66d" stroke-width="4"/>
+    <path d="M100 190 C35 160 12 225 42 272 C-15 330 35 410 100 390 C165 410 215 330 158 272 C188 225 165 160 100 190Z" fill="url(#wood)" stroke="#eac17c" stroke-width="6"/>
+    <circle cx="100" cy="286" r="34" fill="#241912" stroke="#e7c17d" stroke-width="5"/>
+    <rect x="93" y="-8" width="14" height="330" fill="#e8d4ad"/>
+    <path d="M55 340 H145" stroke="#302019" stroke-width="10"/>
+    <path d="M100 0 V365" stroke="#f6e7c8" stroke-width="2"/>
+    <circle cx="100" cy="-8" r="15" fill="#d6a45f"/>
+  </g>
+  <!-- electric guitar -->
+  <g transform="translate(450 160) rotate(13 100 170)">
+    <rect x="91" y="-40" width="20" height="250" rx="5" fill="#d2a16a" stroke="#f0d4a4" stroke-width="3"/>
+    <path d="M100 170 C35 130 5 190 38 235 C5 300 50 355 100 330 C150 355 195 300 162 235 C195 190 165 130 100 170Z" fill="#b45c36" stroke="#f1c27b" stroke-width="6"/>
+    <path d="M100 180 C55 155 35 205 62 240 C38 280 65 310 100 294 C135 310 162 280 138 240 C165 205 145 155 100 180Z" fill="#e0a15b"/>
+    <rect x="74" y="230" width="52" height="14" rx="4" fill="#2b2b2b"/>
+    <rect x="78" y="260" width="44" height="12" rx="4" fill="#2b2b2b"/>
+    <path d="M100 -30 V300" stroke="#fff0cf" stroke-width="2"/>
+  </g>
+  <!-- microphone -->
+  <g transform="translate(650 230)">
+    <path d="M0 40 L-15 245 M0 40 L18 245 M-45 245 H48" stroke="#b7c2ce" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <rect x="-13" y="-5" width="26" height="65" rx="13" fill="#d8e0e8" stroke="#75889a" stroke-width="4"/>
+    <path d="M-12 15 H12 M-12 25 H12 M-12 35 H12" stroke="#647789" stroke-width="3"/>
+  </g>
+  <g fill="#f6d79b" opacity=".8"><circle cx="95" cy="160" r="4"/><circle cx="700" cy="130" r="5"/><circle cx="550" cy="90" r="3"/><circle cx="355" cy="65" r="4"/><circle cx="740" cy="350" r="3"/></g>
+</svg>
